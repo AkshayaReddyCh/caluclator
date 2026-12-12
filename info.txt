@@ -1,0 +1,1 @@
+Python calculator mini-project. Contains the main calculator and earlier experimental implementations.
